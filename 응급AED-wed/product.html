@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제품 상세 — AEDbot</title>
+<meta name="description" content="AED 안내 로봇의 구조, 사양, 핵심 모듈을 상세 이미지와 설명으로 소개합니다.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23ff4628'/%3E%3Cpath d='M13 4l-6 9h4l-1 7 6-9h-4z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html"><span class="dot"></span>AEDbot</a>
+    <button class="nav__toggle" aria-label="메뉴">☰</button>
+    <nav class="nav__links">
+      <a href="index.html">홈</a>
+      <a href="dashboard.html">관제 대시보드</a>
+      <a href="product.html" class="active">제품</a>
+      <a href="map.html">전국 지도</a>
+      <a href="stats.html">로그·통계</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="section" style="padding-top:64px">
+  <div class="wrap product-hero">
+    <div class="reveal">
+      <p class="eyebrow">AEDbot R1</p>
+      <h1 class="h-xl">생명을 싣고 달리는<br>자율주행 로봇</h1>
+      <p class="lead mt-s">대형 공공장소 어디서든 4분 이내 골든타임을 지키도록 설계된 AED 운반·안내 로봇. 스스로 감지하고, 스스로 달려가, 누구나 따라 할 수 있게 안내합니다.</p>
+      <div class="hero__cta" style="justify-content:flex-start">
+        <a class="btn btn--dark btn--lg" href="map.html">배치 지도 보기 →</a>
+      </div>
+    </div>
+    <div class="product-stage reveal">
+      <img src="images/robot-arrived.jpg" alt="AEDbot R1 — 현장 도착 후 화면·음성으로 사용법을 안내하는 모습" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- REAL PRODUCT PHOTOS -->
+<section class="section" style="padding-top:40px">
+  <div class="wrap center reveal">
+    <p class="eyebrow">제품 이미지</p>
+    <h2 class="h-xl">대기부터 안내까지</h2>
+    <p class="lead mt-s">평소엔 조용히 대기하다, 응급 상황이 되면 스스로 달려와 AED를 꺼내 안내합니다.</p>
+  </div>
+  <div class="wrap photoshow mt-l">
+    <figure class="reveal">
+      <div class="pic"><img src="images/robot-standby.jpg" alt="대기 상태의 AEDbot R1 전면"></div>
+      <figcaption>
+        <div class="step">STATE 01 · 대기</div>
+        <h4>스테이션에서 대기</h4>
+        <p>상단 경광등과 측면 라이트로 위치를 알리며 배치 구역을 순찰·대기합니다.</p>
+      </figcaption>
+    </figure>
+    <figure class="reveal">
+      <div class="pic"><img src="images/robot-arrived.jpg" alt="현장 도착 후 화면 안내 중인 AEDbot R1"></div>
+      <figcaption>
+        <div class="step">STATE 02 · 안내</div>
+        <h4>현장 도착 · 화면 안내</h4>
+        <p>“AED가 도착했습니다.” 대형 터치 스크린과 음성으로 환자 상태와 사용법을 안내하고 119에 연결합니다.</p>
+      </figcaption>
+    </figure>
+    <figure class="reveal">
+      <div class="pic"><img src="images/robot-open.jpg" alt="AED 수납고가 열린 AEDbot R1"></div>
+      <figcaption>
+        <div class="step">STATE 03 · 개방</div>
+        <h4>AED 수납고 개방</h4>
+        <p>상단 수납고가 자동으로 열려 AED와 응급 키트를 즉시 꺼낼 수 있습니다.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- KEY MODULES GALLERY -->
+<section class="section" style="padding-top:20px">
+  <div class="wrap center reveal">
+    <p class="eyebrow">핵심 모듈</p>
+    <h2 class="h-xl">모든 부분이 골든타임을 위해</h2>
+  </div>
+  <div class="wrap gallery mt-l">
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-arrived.jpg); background-size:230%; background-position:50% 68%;" role="img" aria-label="AEDbot 안내 디스플레이 근접"></div>
+      <div class="shot__cap"><h4>15.6" 안내 디스플레이</h4><p>고휘도 터치 스크린으로 환자 상태 분석과 AED 사용법을 단계별 표시하고 119에 연결.</p></div>
+    </div>
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-open.jpg); background-size:250%; background-position:40% 32%;" role="img" aria-label="AED 자동 수납고 근접"></div>
+      <div class="shot__cap"><h4>AED 자동 수납고</h4><p>상단 수납고가 자동으로 열려 AED와 응급 키트를 즉시 꺼낼 수 있는 구조.</p></div>
+    </div>
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-arrived.jpg); background-size:330%; background-position:50% 47%;" role="img" aria-label="AI 비전 카메라 근접"></div>
+      <div class="shot__cap"><h4>AI 비전·360° 감지</h4><p>전면 카메라와 센서로 쓰러진 사람을 실시간 감지하고 인파를 안전하게 회피.</p></div>
+    </div>
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-standby.jpg); background-size:230%; background-position:50% 92%;" role="img" aria-label="자율주행 구동부 근접"></div>
+      <div class="shot__cap"><h4>전방향 자율주행 구동부</h4><p>좌우 대형 구동륜과 하단 라이트. 좁은 통로와 경사로도 안정적으로 주행.</p></div>
+    </div>
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-standby.jpg); background-size:300%; background-position:50% 16%;" role="img" aria-label="비상 경광등 근접"></div>
+      <div class="shot__cap"><h4>비상 경광등</h4><p>상단 적색 경광등으로 출동·현장 상황을 원거리에서도 즉시 인지하도록 알림.</p></div>
+    </div>
+
+    <div class="shot reveal">
+      <div class="shot__img crop" style="background-image:url(images/robot-arrived.jpg); background-size:250%; background-position:50% 52%;" role="img" aria-label="음성 안내 및 통신 모듈 근접"></div>
+      <div class="shot__cap"><h4>음성 안내 & 통신 모듈</h4><p>전면 스피커 그릴과 5G 통신으로 음성 안내와 관제·구급대 상황 공유를 동시에.</p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SPEC SHEET -->
+<section class="section--tight" style="background:var(--gray-100)">
+  <div class="wrap stack-2" style="grid-template-columns:1fr 1fr; align-items:start">
+    <div class="reveal">
+      <p class="eyebrow">사양</p>
+      <h2 class="h-lg">AEDbot R1 제원</h2>
+      <p class="lead mt-s" style="font-size:17px">공항·역사·쇼핑몰의 대규모 실내 환경을 기준으로 설계되었습니다.</p>
+    </div>
+    <div class="reveal">
+      <div class="spec-row"><div class="k">크기 (H×W×D)</div><div class="v">1,240 × 560 × 560 mm</div></div>
+      <div class="spec-row"><div class="k">중량</div><div class="v">약 62 kg (AED 포함)</div></div>
+      <div class="spec-row"><div class="k">최대 속도</div><div class="v">1.6 m/s (보행자 안전 모드)</div></div>
+      <div class="spec-row"><div class="k">주행 방식</div><div class="v">4륜 옴니휠 전방향 자율주행</div></div>
+      <div class="spec-row"><div class="k">센서</div><div class="v">360° 라이다 · 스테레오 카메라 · AI 비전</div></div>
+      <div class="spec-row"><div class="k">디스플레이</div><div class="v">15.6" 고휘도 터치 스크린</div></div>
+      <div class="spec-row"><div class="k">탑재 AED</div><div class="v">표준 반자동 제세동기 1대</div></div>
+      <div class="spec-row"><div class="k">배터리</div><div class="v">연속 가동 10시간 · 자동 도킹 충전</div></div>
+      <div class="spec-row"><div class="k">통신</div><div class="v">5G / Wi-Fi 6 · 관제 서버 실시간 연동</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <div><strong style="color:var(--ink)">AEDbot</strong> · 응급 AED 운반·안내 로봇 관제 시스템</div>
+    <div>© 2026 AEDbot. 관리자 및 시설 운영자 전용 데모.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

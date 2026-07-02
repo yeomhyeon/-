@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관제 대시보드 — AEDbot</title>
+<meta name="description" content="전체 AED 로봇의 상태를 한눈에 보여주는 실시간 관제 대시보드.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23ff4628'/%3E%3Cpath d='M13 4l-6 9h4l-1 7 6-9h-4z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html"><span class="dot"></span>AEDbot</a>
+    <button class="nav__toggle" aria-label="메뉴">☰</button>
+    <nav class="nav__links">
+      <a href="index.html">홈</a>
+      <a href="dashboard.html" class="active">관제 대시보드</a>
+      <a href="product.html">제품</a>
+      <a href="map.html">전국 지도</a>
+      <a href="stats.html">로그·통계</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HEADER -->
+<section class="phead">
+  <div class="wrap reveal">
+    <p class="eyebrow">Control Center</p>
+    <h1 class="h-xl">관제 대시보드</h1>
+    <p class="lead">전국에 배치된 모든 AED 로봇의 상태·배터리·임무 현황을 실시간으로 한눈에.</p>
+  </div>
+</section>
+
+<!-- KPIs -->
+<section class="section--tight" style="padding-top:32px">
+  <div class="wrap reveal">
+    <div class="kpi">
+      <div class="kpi__box">
+        <div class="kpi__lbl">전체 배치 로봇</div>
+        <div class="kpi__val"><span id="kpiTotal">–</span><small>대</small></div>
+      </div>
+      <div class="kpi__box">
+        <div class="kpi__lbl">가동 중</div>
+        <div class="kpi__val"><span id="kpiActive">–</span><small>대</small></div>
+      </div>
+      <div class="kpi__box">
+        <div class="kpi__lbl">현재 임무 수행</div>
+        <div class="kpi__val"><span class="up" id="kpiMission">–</span><small>건</small></div>
+      </div>
+      <div class="kpi__box">
+        <div class="kpi__lbl">평균 도착 시간</div>
+        <div class="kpi__val">41<small>초</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN GRID -->
+<section class="section--tight" style="padding-top:8px">
+  <div class="wrap">
+    <div class="stack-2" style="grid-template-columns:1.55fr 1fr">
+
+      <!-- Robot fleet panel -->
+      <div class="panel reveal">
+        <div class="panel__head">
+          <h3>로봇 상태</h3>
+          <div class="spacer"></div>
+          <div class="filters">
+            <button class="chip active" data-filter="all">전체</button>
+            <button class="chip" data-filter="dispatch">출동중</button>
+            <button class="chip" data-filter="guide">안내중</button>
+            <button class="chip" data-filter="return">복귀중</button>
+            <button class="chip" data-filter="idle">대기중</button>
+            <button class="chip" data-filter="charge">충전중</button>
+          </div>
+        </div>
+        <div class="rlist" id="robotList"></div>
+      </div>
+
+      <!-- Live feed panel -->
+      <div class="panel reveal">
+        <div class="panel__head">
+          <h3>실시간 활동 피드</h3>
+          <span class="badge s-dispatch pulse" style="margin-left:auto">LIVE</span>
+        </div>
+        <div class="feed" id="feed"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <div><strong style="color:var(--ink)">AEDbot</strong> · 응급 AED 운반·안내 로봇 관제 시스템</div>
+    <div>© 2026 AEDbot. 관리자 및 시설 운영자 전용 데모.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

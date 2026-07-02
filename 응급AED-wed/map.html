@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전국 지도 — AEDbot</title>
+<meta name="description" content="로봇 위치와 응급 발생 위치를 보여주는 전국 지도 및 지역별 실내 배치 도면.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23ff4628'/%3E%3Cpath d='M13 4l-6 9h4l-1 7 6-9h-4z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html"><span class="dot"></span>AEDbot</a>
+    <button class="nav__toggle" aria-label="메뉴">☰</button>
+    <nav class="nav__links">
+      <a href="index.html">홈</a>
+      <a href="dashboard.html">관제 대시보드</a>
+      <a href="product.html">제품</a>
+      <a href="map.html" class="active">전국 지도</a>
+      <a href="stats.html">로그·통계</a>
+    </nav>
+  </div>
+</header>
+
+<section class="phead">
+  <div class="wrap reveal">
+    <p class="eyebrow">Live Map</p>
+    <h1 class="h-xl">전국 지도</h1>
+    <p class="lead">전국에 배치된 로봇의 위치와 실시간 응급 발생 지점을 확인하세요. 지역을 선택하면 해당 시설의 실내 배치 도면이 나타납니다.</p>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top:24px">
+  <div class="wrap">
+    <div class="maplayout">
+
+      <!-- NATIONAL MAP -->
+      <div class="reveal">
+        <div class="mapcanvas">
+          <svg id="koreaMap" viewBox="0 0 380 520" xmlns="http://www.w3.org/2000/svg">
+            <!-- region landmasses (schematic) -->
+            <path class="region" data-region="incheon" d="M70,150 L70,112 Q88,96 120,106 L120,150 Z"/>
+            <path class="region" data-region="seoul"   d="M120,106 Q140,92 176,102 L196,150 L120,150 Z"/>
+            <path class="region" data-region="daejeon" d="M120,150 L196,150 L206,214 Q210,258 176,274 L140,270 Q112,254 112,210 Z"/>
+            <path class="region" data-region="daegu"   d="M206,214 L256,226 Q290,250 288,300 L236,314 Q210,288 205,254 Z"/>
+            <path class="region" data-region="busan"   d="M236,314 L288,300 Q300,340 278,378 Q255,400 240,382 L228,340 Z"/>
+            <path class="region" data-region="gwangju" d="M112,254 L176,274 L228,340 L200,392 Q150,406 120,378 Q98,340 100,300 Z"/>
+            <ellipse class="region" data-region="jeju" cx="120" cy="486" rx="36" ry="21"/>
+            <!-- JS injects robot + emergency markers here -->
+            <g id="markerLayer"></g>
+          </svg>
+          <div class="legend">
+            <span><i style="background:#202020"></i>로봇 배치 (숫자=대수)</span>
+            <span><i style="background:#ff4628"></i>응급 발생 지점</span>
+            <span><i style="background:#202020;opacity:.4"></i>선택 지역</span>
+          </div>
+        </div>
+        <div class="region-tabs">
+          <button class="chip" data-indoor="seoul">서울·수도권</button>
+          <button class="chip" data-indoor="incheon">인천·공항</button>
+          <button class="chip" data-indoor="busan">부산</button>
+          <button class="chip" data-indoor="daegu">대구</button>
+          <button class="chip" data-indoor="jeju">제주</button>
+        </div>
+      </div>
+
+      <!-- INDOOR DETAIL -->
+      <div class="indoor reveal">
+        <div class="indoor__head">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="#ff4628" stroke-width="2.2"/><path d="M3 9h18M9 21V9" stroke="#202020" stroke-width="2.2"/></svg>
+          <h3 id="indoorTitle">실내 배치 도면</h3>
+        </div>
+        <div class="indoor__body" id="indoorBody"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <div><strong style="color:var(--ink)">AEDbot</strong> · 응급 AED 운반·안내 로봇 관제 시스템</div>
+    <div>© 2026 AEDbot. 관리자 및 시설 운영자 전용 데모.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
